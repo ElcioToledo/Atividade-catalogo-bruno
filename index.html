@@ -20,6 +20,15 @@
     </section>
   </main>
 
+<div id="modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); justify-content:center; align-items:center;">
+  <div style="background:#fff; padding:25px; border-radius:10px; max-width:380px; text-align:center;">
+    <h3 id="modal-titulo"></h3>
+    <p id="modal-desc" style="margin:15px 0; color:#555;"></p>
+    <p id="modal-preco" style="font-weight:bold; color:#0056b3; margin-bottom:20px;"></p>
+    <button onclick="document.getElementById('modal').style.display='none'" style="padding:8px 20px; background:#0056b3; color:#fff; border:none; border-radius:5px; cursor:pointer;">Fechar</button>
+  </div>
+</div>
+
   <footer>
     <p>Oficina Mecânica - 2026</p>
   </footer>

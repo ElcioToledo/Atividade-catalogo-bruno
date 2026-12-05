@@ -1,23 +1,27 @@
 const produtos = [
   {
-    nome: "Notebook",
-    preco: 3500,
-    imagem: "imagens/notebook.jpg.jfif/notebook.jpg.jfif"
+    nome: "Troca de Óleo",
+    preco: 150.00,
+    imagem: "imagens/trocadeoleo.jpg.jfif/trocadeoleo.jpg.jfif",
+    descricao: "Subistituição completa de óleo do motor e filtro de óleo com verificação de nível"
   },
   {
-    nome: "Mouse",
-    preco: 120,
-    imagem: "imagens/mouse.jpg.jfif/mouse.jpg.jfif"
+    nome: "Alinhamento",
+    preco: 120.00,
+    imagem: "imagens/alinhamento.jpg.jfif/alinhamento.jpg.jfif",
+    descricao: "Alinhamento computadorizado 3D e balanceamento das quatro rodas"
   },
   {
-    nome: "Teclado",
-    preco: 250,
-    imagem: "imagens/teclado.jpg.jfif/teclado.jpg.jfif"
+    nome: "Freios",
+    preco: 280.00,
+    imagem: "imagens/freios.jpg.jfif/freios.jpg.jfif",
+    descricao: "Troca de pastrilhas, revisão de discos e sangria do fluido de freio"
   },
     {
-    nome: "cadeira",
-    preco: 550,
-    imagem: "imagens/cadeira.jpg.jfif/cadeira.jpg.jfif"
+    nome: "Revisão Geral",
+    preco: 450.00,
+    imagem: "imagens/revisãogeral.jpg.jfif/revisãogeral.jpg.jpg",
+    descricao: "Check-up completo do motor, suspenção, bateria, freios e parte elétrica"
   },  
 ];
 
@@ -45,8 +49,11 @@ function criarCard(produto) {
   botao.textContent = "Ver detalhes";
 
   botao.addEventListener("click", function() {
-    alert("Produto: " + produto.nome);
-  });
+  document.getElementById("modal-titulo").textContent = produto.nome;
+  document.getElementById("modal-desc").textContent = produto.descricao;
+  document.getElementById("modal-preco").textContent = produto.preco.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+  document.getElementById("modal").style.display = "flex";
+});
 
   card.append(imagem, nome, preco, botao);
   return card;
